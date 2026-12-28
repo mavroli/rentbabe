@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f1d1b8"/><stop offset="1" stop-color="#f8eee5"/></linearGradient>
+<linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#80584a"/><stop offset="1" stop-color="#4b3a45"/></linearGradient></defs>
+<rect width="420" height="520" fill="url(#bg)"/>
+<circle cx="330" cy="85" r="54" fill="#fff" opacity=".18"/><circle cx="70" cy="390" r="95" fill="#fff" opacity=".15"/>
+<path d="M72 520 Q85 360 210 350 Q340 360 350 520Z" fill="url(#shirt)"/>
+<path d="M123 200 Q100 60 210 54 Q330 58 300 225 L290 310 Q250 360 165 340 Q112 305 123 200Z" fill="#26232b"/>
+<ellipse cx="210" cy="218" rx="83" ry="112" fill="#e0b79e"/>
+<path d="M125 190 Q112 78 218 70 Q312 78 300 190 Q260 130 205 139 Q162 145 125 190Z" fill="#26232b"/>
+<path d="M164 220 q14 -10 28 0 M230 220 q14 -10 28 0" stroke="#49353a" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M202 245 q9 8 18 0" stroke="#b66e69" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M181 285 Q210 302 240 284" stroke="#9d5558" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M128 192 Q105 265 142 329 M291 180 Q319 268 278 333" stroke="#26232b" stroke-width="22" fill="none" stroke-linecap="round"/>
+<circle cx="174" cy="230" r="5" fill="#352a32"/><circle cx="247" cy="230" r="5" fill="#352a32"/>
+<text x="22" y="488" font-family="Arial,sans-serif" font-size="18" fill="#6b5651" opacity=".65">Sam</text>
+</svg>
